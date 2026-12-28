@@ -30,3 +30,16 @@ p > a:first-of-type {
 body {
 	overflow: hidden;
 }
+#btnMusica {
+	position: absolute;
+	top: 16px;
+	right: 16px;
+	z-index: 1;
+	padding: 10px 16px;
+	font: 16px Verdana;
+	color: white;
+	background: #d11d1d;
+	border: none;
+	border-radius: 20px;
+	cursor: pointer;
+}
